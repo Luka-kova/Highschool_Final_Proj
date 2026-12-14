@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4161ba409bb99784fae8ebdf58f3b997, type: 3}
+  m_Name: WeaponDatabase
+  m_EditorClassIdentifier: Core::WeaponDatabase
+  allAvailableWeapons:
+  - {fileID: 3147523881517019609, guid: b4df0f7b46e4bf845b5adbf8492093bd, type: 3}
+  - {fileID: 3147523881517019609, guid: 6af897b69e8ee7f46a24389281c2ac88, type: 3}

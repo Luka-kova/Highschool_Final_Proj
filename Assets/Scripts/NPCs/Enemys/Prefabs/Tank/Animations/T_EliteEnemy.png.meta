@@ -1,0 +1,1737 @@
+fileFormatVersion: 2
+guid: 32b28773d33aadf48ae7245f04bdcc39
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2031140911045751658
+    second: T_EliteEnemy_0
+  - first:
+      213: 5368905956712156227
+    second: T_EliteEnemy_1
+  - first:
+      213: -3816713157181621779
+    second: T_EliteEnemy_2
+  - first:
+      213: 7275457645838591091
+    second: T_EliteEnemy_3
+  - first:
+      213: 3204875547245429586
+    second: T_EliteEnemy_4
+  - first:
+      213: -1101818036679192507
+    second: T_EliteEnemy_5
+  - first:
+      213: -8507663948123798241
+    second: T_EliteEnemy_6
+  - first:
+      213: -6033119629429233291
+    second: T_EliteEnemy_7
+  - first:
+      213: 4309270796390683737
+    second: T_EliteEnemy_8
+  - first:
+      213: -2259953892302136912
+    second: T_EliteEnemy_9
+  - first:
+      213: 378763265243053605
+    second: T_EliteEnemy_10
+  - first:
+      213: 7222014695202241504
+    second: T_EliteEnemy_11
+  - first:
+      213: 4736148029729587876
+    second: T_EliteEnemy_12
+  - first:
+      213: -5117634023625777465
+    second: T_EliteEnemy_13
+  - first:
+      213: 7955084006804185004
+    second: T_EliteEnemy_14
+  - first:
+      213: -453796398988535234
+    second: T_EliteEnemy_15
+  - first:
+      213: 5792786254027540574
+    second: T_EliteEnemy_16
+  - first:
+      213: 7229339847207387309
+    second: T_EliteEnemy_17
+  - first:
+      213: 5392230468514800882
+    second: T_EliteEnemy_18
+  - first:
+      213: 2526633673009222399
+    second: T_EliteEnemy_19
+  - first:
+      213: -4625018480102279276
+    second: T_EliteEnemy_20
+  - first:
+      213: -3513415443264898890
+    second: T_EliteEnemy_21
+  - first:
+      213: -7645190676918708031
+    second: T_EliteEnemy_22
+  - first:
+      213: -3307338505639319235
+    second: T_EliteEnemy_23
+  - first:
+      213: -1486543481045807002
+    second: T_EliteEnemy_24
+  - first:
+      213: 312330702524407103
+    second: T_EliteEnemy_25
+  - first:
+      213: 8276146294411616563
+    second: T_EliteEnemy_26
+  - first:
+      213: -6689510948577077363
+    second: T_EliteEnemy_27
+  - first:
+      213: -3750690124245919517
+    second: T_EliteEnemy_28
+  - first:
+      213: 2833001777490402303
+    second: T_EliteEnemy_29
+  - first:
+      213: -5622892128148388291
+    second: T_EliteEnemy_30
+  - first:
+      213: -2667009510810341140
+    second: T_EliteEnemy_31
+  - first:
+      213: 8802356812927969898
+    second: T_EliteEnemy_32
+  - first:
+      213: -5899586816835131459
+    second: T_EliteEnemy_33
+  - first:
+      213: 7828430832320316516
+    second: T_EliteEnemy_34
+  - first:
+      213: -4178819571992814060
+    second: T_EliteEnemy_35
+  - first:
+      213: 7326392503100050942
+    second: T_EliteEnemy_36
+  - first:
+      213: -6945310148820441992
+    second: T_EliteEnemy_37
+  - first:
+      213: -4702920777885554969
+    second: T_EliteEnemy_38
+  - first:
+      213: 6416110401277167695
+    second: T_EliteEnemy_39
+  - first:
+      213: 3806423680224839697
+    second: T_EliteEnemy_40
+  - first:
+      213: 5289139825857144573
+    second: T_EliteEnemy_41
+  - first:
+      213: -1862978608848884525
+    second: T_EliteEnemy_42
+  - first:
+      213: 7483726908220871931
+    second: T_EliteEnemy_43
+  - first:
+      213: 706283244730453043
+    second: T_EliteEnemy_44
+  - first:
+      213: -4088286999484366387
+    second: T_EliteEnemy_45
+  - first:
+      213: -788863227046425611
+    second: T_EliteEnemy_46
+  - first:
+      213: -419784544899288831
+    second: T_EliteEnemy_47
+  - first:
+      213: 3585591281167569859
+    second: T_EliteEnemy_48
+  - first:
+      213: 3580848396426978821
+    second: T_EliteEnemy_49
+  - first:
+      213: -5335737185905208654
+    second: T_EliteEnemy_50
+  - first:
+      213: -6360053315313582132
+    second: T_EliteEnemy_51
+  - first:
+      213: -4292725385312839078
+    second: T_EliteEnemy_52
+  - first:
+      213: -5997891868236386299
+    second: T_EliteEnemy_53
+  - first:
+      213: 8936126185154852427
+    second: T_EliteEnemy_54
+  - first:
+      213: -1225312658248384311
+    second: T_EliteEnemy_55
+  - first:
+      213: 6063513069971405195
+    second: T_EliteEnemy_56
+  - first:
+      213: 8631752303162903463
+    second: T_EliteEnemy_57
+  - first:
+      213: 8520088119931445256
+    second: T_EliteEnemy_58
+  - first:
+      213: -694651823844280637
+    second: T_EliteEnemy_59
+  - first:
+      213: -8795490180996490313
+    second: T_EliteEnemy_60
+  - first:
+      213: -6823981136086864481
+    second: T_EliteEnemy_61
+  - first:
+      213: -7474246998197714695
+    second: T_EliteEnemy_62
+  - first:
+      213: -2586377914669613877
+    second: T_EliteEnemy_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: T_EliteEnemy_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 405
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6335aba5ef003c10800000000000000
+      internalID: 2031140911045751658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 405
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c8e4e958f228a40800000000000000
+      internalID: 5368905956712156227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 405
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de931a8fa9f480bc0800000000000000
+      internalID: -3816713157181621779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_3
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 405
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374eb9e8e2e97f460800000000000000
+      internalID: 7275457645838591091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_4
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 405
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25346ee74510a7c20800000000000000
+      internalID: 3204875547245429586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_5
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 405
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5405e94555e85b0f0800000000000000
+      internalID: -1101818036679192507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_6
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 405
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f150fa7f6b4bee980800000000000000
+      internalID: -8507663948123798241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_7
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 405
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5792f6079ad064ca0800000000000000
+      internalID: -6033119629429233291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_8
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 405
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954d4d335fa9dcb30800000000000000
+      internalID: 4309270796390683737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_9
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 326
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9d190a8e703a0e0800000000000000
+      internalID: -2259953892302136912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_10
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 326
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e77c6de23a14500800000000000000
+      internalID: 378763265243053605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 325
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb3e26f910c93460800000000000000
+      internalID: 7222014695202241504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_12
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 326
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2c2b33a8d2ab140800000000000000
+      internalID: 4736148029729587876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_13
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 325
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce155b48f28af8b0800000000000000
+      internalID: -5117634023625777465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_14
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 327
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf54ff91c2266e60800000000000000
+      internalID: 7955084006804185004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_15
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 245
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3adfe5549ac3b9f0800000000000000
+      internalID: -453796398988535234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_16
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 245
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58c313186c146050800000000000000
+      internalID: 5792786254027540574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_17
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 245
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da08f51d946c35460800000000000000
+      internalID: 7229339847207387309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 245
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4ecd6ba0d05da40800000000000000
+      internalID: 5392230468514800882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_19
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 257
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2514d50f7601320800000000000000
+      internalID: 2526633673009222399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_20
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 245
+        width: 28
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497f2ed5232a0dfb0800000000000000
+      internalID: -4625018480102279276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_21
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 245
+        width: 29
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8f2dbe447dd3fc0800000000000000
+      internalID: -3513415443264898890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_22
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 245
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8d126d593d6e590800000000000000
+      internalID: -7645190676918708031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_23
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 245
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39a563f629f912d0800000000000000
+      internalID: -3307338505639319235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_24
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 245
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660971d749cbe5be0800000000000000
+      internalID: -1486543481045807002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_25
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 239
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d5a608e1f955400800000000000000
+      internalID: 312330702524407103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_26
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 242
+        width: 48
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331e193b437cad270800000000000000
+      internalID: 8276146294411616563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_27
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 245
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d871afc1c351a23a0800000000000000
+      internalID: -6689510948577077363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_28
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 165
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e891c9343fd2fbc0800000000000000
+      internalID: -3750690124245919517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_29
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 165
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb9d535b18d05720800000000000000
+      internalID: 2833001777490402303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_30
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 165
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36006b966977f1b0800000000000000
+      internalID: -5622892128148388291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_31
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 165
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0bf87faf0ecfad0800000000000000
+      internalID: -2667009510810341140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_32
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 165
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6aafcc62e0482a70800000000000000
+      internalID: 8802356812927969898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_33
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 71
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7e6f42c05702ea0800000000000000
+      internalID: -5899586816835131459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_34
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 71
+        width: 73
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4640b2d7d5c24ac60800000000000000
+      internalID: 7828430832320316516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_35
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 72
+        width: 73
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e1be65db9d106c0800000000000000
+      internalID: -4178819571992814060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_36
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 94
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd0d582a239ca560800000000000000
+      internalID: 7326392503100050942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_37
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 76
+        width: 68
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87464aca73d4d9f90800000000000000
+      internalID: -6945310148820441992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_39
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 78
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4880db7a6a9a0950800000000000000
+      internalID: 6416110401277167695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_40
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 85
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118cf6c7b2223d430800000000000000
+      internalID: 3806423680224839697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_41
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 85
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6269706acc66940800000000000000
+      internalID: 5289139825857144573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_42
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 85
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc296363de5526e0800000000000000
+      internalID: -1862978608848884525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_43
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 85
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf49988f8f98bd760800000000000000
+      internalID: 7483726908220871931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_44
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 85
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c08f87ed83dc900800000000000000
+      internalID: 706283244730453043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_45
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 85
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc103e772ac7347c0800000000000000
+      internalID: -4088286999484366387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_46
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 85
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb878713156d05f0800000000000000
+      internalID: -788863227046425611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_47
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 85
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10134173e20ac2af0800000000000000
+      internalID: -419784544899288831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_48
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 85
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c31bbfd54492c130800000000000000
+      internalID: 3585591281167569859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_49
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 79
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506ae87f4aab1b130800000000000000
+      internalID: 3580848396426978821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_50
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 79
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b21743ac47a3f5b0800000000000000
+      internalID: -5335737185905208654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_51
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 79
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf303ce43d8cb7a0800000000000000
+      internalID: -6360053315313582132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_52
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 82
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a5022810d2d64c0800000000000000
+      internalID: -4292725385312839078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_53
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 86
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500f090cf1533cca0800000000000000
+      internalID: -5997891868236386299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_54
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 87
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46b8367b6f730c70800000000000000
+      internalID: 8936126185154852427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_55
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 94
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0c05a11a0defee0800000000000000
+      internalID: -1225312658248384311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_56
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 93
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b897592e20de52450800000000000000
+      internalID: 6063513069971405195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_58
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 11
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8002a83f00f6d3670800000000000000
+      internalID: 8520088119931445256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_59
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 10
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c63f2db8d91c56f0800000000000000
+      internalID: -694651823844280637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_60
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 11
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb9448e74420f580800000000000000
+      internalID: -8795490180996490313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_61
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 10
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d639dcf495c41a0800000000000000
+      internalID: -6823981136086864481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_62
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 12
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f045e494f3264890800000000000000
+      internalID: -7474246998197714695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_EliteEnemy_63
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 13
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccb3356df65b1cd0800000000000000
+      internalID: -2586377914669613877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b6ecf83a7a07624d9c743c3c0066a88
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      T_EliteEnemy_0: 2031140911045751658
+      T_EliteEnemy_1: 5368905956712156227
+      T_EliteEnemy_10: 378763265243053605
+      T_EliteEnemy_11: 7222014695202241504
+      T_EliteEnemy_12: 4736148029729587876
+      T_EliteEnemy_13: -5117634023625777465
+      T_EliteEnemy_14: 7955084006804185004
+      T_EliteEnemy_15: -453796398988535234
+      T_EliteEnemy_16: 5792786254027540574
+      T_EliteEnemy_17: 7229339847207387309
+      T_EliteEnemy_18: 5392230468514800882
+      T_EliteEnemy_19: 2526633673009222399
+      T_EliteEnemy_2: -3816713157181621779
+      T_EliteEnemy_20: -4625018480102279276
+      T_EliteEnemy_21: -3513415443264898890
+      T_EliteEnemy_22: -7645190676918708031
+      T_EliteEnemy_23: -3307338505639319235
+      T_EliteEnemy_24: -1486543481045807002
+      T_EliteEnemy_25: 312330702524407103
+      T_EliteEnemy_26: 8276146294411616563
+      T_EliteEnemy_27: -6689510948577077363
+      T_EliteEnemy_28: -3750690124245919517
+      T_EliteEnemy_29: 2833001777490402303
+      T_EliteEnemy_3: 7275457645838591091
+      T_EliteEnemy_30: -5622892128148388291
+      T_EliteEnemy_31: -2667009510810341140
+      T_EliteEnemy_32: 8802356812927969898
+      T_EliteEnemy_33: -5899586816835131459
+      T_EliteEnemy_34: 7828430832320316516
+      T_EliteEnemy_35: -4178819571992814060
+      T_EliteEnemy_36: 7326392503100050942
+      T_EliteEnemy_37: -6945310148820441992
+      T_EliteEnemy_38: -4702920777885554969
+      T_EliteEnemy_39: 6416110401277167695
+      T_EliteEnemy_4: 3204875547245429586
+      T_EliteEnemy_40: 3806423680224839697
+      T_EliteEnemy_41: 5289139825857144573
+      T_EliteEnemy_42: -1862978608848884525
+      T_EliteEnemy_43: 7483726908220871931
+      T_EliteEnemy_44: 706283244730453043
+      T_EliteEnemy_45: -4088286999484366387
+      T_EliteEnemy_46: -788863227046425611
+      T_EliteEnemy_47: -419784544899288831
+      T_EliteEnemy_48: 3585591281167569859
+      T_EliteEnemy_49: 3580848396426978821
+      T_EliteEnemy_5: -1101818036679192507
+      T_EliteEnemy_50: -5335737185905208654
+      T_EliteEnemy_51: -6360053315313582132
+      T_EliteEnemy_52: -4292725385312839078
+      T_EliteEnemy_53: -5997891868236386299
+      T_EliteEnemy_54: 8936126185154852427
+      T_EliteEnemy_55: -1225312658248384311
+      T_EliteEnemy_56: 6063513069971405195
+      T_EliteEnemy_57: 8631752303162903463
+      T_EliteEnemy_58: 8520088119931445256
+      T_EliteEnemy_59: -694651823844280637
+      T_EliteEnemy_6: -8507663948123798241
+      T_EliteEnemy_60: -8795490180996490313
+      T_EliteEnemy_61: -6823981136086864481
+      T_EliteEnemy_62: -7474246998197714695
+      T_EliteEnemy_63: -2586377914669613877
+      T_EliteEnemy_7: -6033119629429233291
+      T_EliteEnemy_8: 4309270796390683737
+      T_EliteEnemy_9: -2259953892302136912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

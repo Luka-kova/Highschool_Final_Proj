@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 013cc49896dae424c93f36e91e5a38d5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerDeathEvent: {instanceID: 0}
+  - player: {instanceID: 0}
+  - particleSys: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

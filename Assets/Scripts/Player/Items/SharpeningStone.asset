@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e62c686c8a6aed4db5dfca8b3670394, type: 3}
+  m_Name: SharpeningStone
+  m_EditorClassIdentifier: Core::ItemSO
+  itemSprite: {fileID: -531081416659299767, guid: 8f4ba9f1a9d01c447a8d1d6bfcc55810, type: 3}
+  id: 2
+  name: Sharpening stone
+  description: Makes your weapons stronger
+  onGroundPrefab: {fileID: 5544798515732126893, guid: 9610ea8b34d13e545bacc243a99bbd26, type: 3}
+  healthBuff: 0
+  healPercBuff: 0
+  damageBuff: 10
+  damagePercBuff: 5
+  damageReduction: 0
+  damagePercReduction: 0

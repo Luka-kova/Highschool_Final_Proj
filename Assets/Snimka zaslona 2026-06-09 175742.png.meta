@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: d448eaf49fda8824d9cb9ef2c562e760
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6897421226891034094
+    second: Snimka zaslona 2026-06-09 175742_0
+  - first:
+      213: 8384628362212766451
+    second: Snimka zaslona 2026-06-09 175742_1
+  - first:
+      213: 3108938641271795156
+    second: Snimka zaslona 2026-06-09 175742_2
+  - first:
+      213: -1192906326425179534
+    second: Snimka zaslona 2026-06-09 175742_3
+  - first:
+      213: -5007768943560408508
+    second: Snimka zaslona 2026-06-09 175742_4
+  - first:
+      213: -7451893234320778241
+    second: Snimka zaslona 2026-06-09 175742_5
+  - first:
+      213: 5530545838267558889
+    second: Snimka zaslona 2026-06-09 175742_6
+  - first:
+      213: -2372250503952155615
+    second: Snimka zaslona 2026-06-09 175742_7
+  - first:
+      213: -8009549207947492660
+    second: Snimka zaslona 2026-06-09 175742_8
+  - first:
+      213: -39023427751887792
+    second: Snimka zaslona 2026-06-09 175742_9
+  - first:
+      213: -2886930672696684044
+    second: Snimka zaslona 2026-06-09 175742_10
+  - first:
+      213: 6735079357574770224
+    second: Snimka zaslona 2026-06-09 175742_11
+  - first:
+      213: -2497381895209393435
+    second: Snimka zaslona 2026-06-09 175742_12
+  - first:
+      213: -413785680963817700
+    second: Snimka zaslona 2026-06-09 175742_13
+  - first:
+      213: -5977885339196818340
+    second: Snimka zaslona 2026-06-09 175742_14
+  - first:
+      213: 4050825280880037941
+    second: Snimka zaslona 2026-06-09 175742_15
+  - first:
+      213: -3176030018348392519
+    second: Snimka zaslona 2026-06-09 175742_16
+  - first:
+      213: 1487304424874295893
+    second: Snimka zaslona 2026-06-09 175742_17
+  - first:
+      213: -4984965889486564505
+    second: Snimka zaslona 2026-06-09 175742_18
+  - first:
+      213: 7887778434624391173
+    second: Snimka zaslona 2026-06-09 175742_19
+  - first:
+      213: -717681135840024071
+    second: Snimka zaslona 2026-06-09 175742_20
+  - first:
+      213: 6015128994453234563
+    second: Snimka zaslona 2026-06-09 175742_21
+  - first:
+      213: -6488001532431536301
+    second: Snimka zaslona 2026-06-09 175742_22
+  - first:
+      213: 5334399505184068567
+    second: Snimka zaslona 2026-06-09 175742_23
+  - first:
+      213: 7906151226391023608
+    second: Snimka zaslona 2026-06-09 175742_24
+  - first:
+      213: -2611295441082194866
+    second: Snimka zaslona 2026-06-09 175742_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 167
+        width: 35
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed341fcf0098bf50800000000000000
+      internalID: 6897421226891034094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 279
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f27b5f521f2c5470800000000000000
+      internalID: 8384628362212766451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_2
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 276
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddad7de83b252b20800000000000000
+      internalID: 3108938641271795156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_3
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 280
+        width: 61
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a6c133402f17fe0800000000000000
+      internalID: -1192906326425179534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 269
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44249d99da4d08ab0800000000000000
+      internalID: -5007768943560408508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_5
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 280
+        width: 61
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb5c20d59e859890800000000000000
+      internalID: -7451893234320778241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_6
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 275
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebe3f7432270cc40800000000000000
+      internalID: 5530545838267558889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_7
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 254
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cb0b14cb2141fd0800000000000000
+      internalID: -2372250503952155615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_8
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 189
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc247498e6d58d090800000000000000
+      internalID: -8009549207947492660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_9
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 271
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c3ee2366c557ff0800000000000000
+      internalID: -39023427751887792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_10
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 189
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f11cba49df8fe7d0800000000000000
+      internalID: -2886930672696684044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_11
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 189
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e6f42edfec77d50800000000000000
+      internalID: 6735079357574770224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_12
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 189
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26d83e564875dd0800000000000000
+      internalID: -2497381895209393435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_13
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 189
+        width: 34
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f22019d10f14af0800000000000000
+      internalID: -413785680963817700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_14
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 189
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c7829c4f84a0da0800000000000000
+      internalID: -5977885339196818340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_15
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 189
+        width: 81
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530d60a712c673830800000000000000
+      internalID: 4050825280880037941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_16
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 189
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfdd5096897ce3d0800000000000000
+      internalID: -3176030018348392519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_17
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 134
+        width: 14
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552cf7d8e77f3a410800000000000000
+      internalID: 1487304424874295893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_18
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 121
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763d6bb5fe7d1dab0800000000000000
+      internalID: -4984965889486564505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_19
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 39
+        width: 444
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50806cee1b4077d60800000000000000
+      internalID: 7887778434624391173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_20
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 130
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9a1443fc84a06f0800000000000000
+      internalID: -717681135840024071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_21
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 104
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383a98073f70a7350800000000000000
+      internalID: 6015128994453234563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_22
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 109
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f6a3d2bfcf5f5a0800000000000000
+      internalID: -6488001532431536301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_23
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 34
+        width: 38
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3148c4618970a40800000000000000
+      internalID: 5334399505184068567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_24
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 18
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff4e8dd6aa48bd60800000000000000
+      internalID: 7906151226391023608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snimka zaslona 2026-06-09 175742_25
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 34
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44e2bea1a0d2cbd0800000000000000
+      internalID: -2611295441082194866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Snimka zaslona 2026-06-09 175742_0: 6897421226891034094
+      Snimka zaslona 2026-06-09 175742_1: 8384628362212766451
+      Snimka zaslona 2026-06-09 175742_10: -2886930672696684044
+      Snimka zaslona 2026-06-09 175742_11: 6735079357574770224
+      Snimka zaslona 2026-06-09 175742_12: -2497381895209393435
+      Snimka zaslona 2026-06-09 175742_13: -413785680963817700
+      Snimka zaslona 2026-06-09 175742_14: -5977885339196818340
+      Snimka zaslona 2026-06-09 175742_15: 4050825280880037941
+      Snimka zaslona 2026-06-09 175742_16: -3176030018348392519
+      Snimka zaslona 2026-06-09 175742_17: 1487304424874295893
+      Snimka zaslona 2026-06-09 175742_18: -4984965889486564505
+      Snimka zaslona 2026-06-09 175742_19: 7887778434624391173
+      Snimka zaslona 2026-06-09 175742_2: 3108938641271795156
+      Snimka zaslona 2026-06-09 175742_20: -717681135840024071
+      Snimka zaslona 2026-06-09 175742_21: 6015128994453234563
+      Snimka zaslona 2026-06-09 175742_22: -6488001532431536301
+      Snimka zaslona 2026-06-09 175742_23: 5334399505184068567
+      Snimka zaslona 2026-06-09 175742_24: 7906151226391023608
+      Snimka zaslona 2026-06-09 175742_25: -2611295441082194866
+      Snimka zaslona 2026-06-09 175742_3: -1192906326425179534
+      Snimka zaslona 2026-06-09 175742_4: -5007768943560408508
+      Snimka zaslona 2026-06-09 175742_5: -7451893234320778241
+      Snimka zaslona 2026-06-09 175742_6: 5530545838267558889
+      Snimka zaslona 2026-06-09 175742_7: -2372250503952155615
+      Snimka zaslona 2026-06-09 175742_8: -8009549207947492660
+      Snimka zaslona 2026-06-09 175742_9: -39023427751887792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5454705755705393627
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2064112196350281796}
+  - component: {fileID: 3147523881517019609}
+  m_Layer: 0
+  m_Name: Sword 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2064112196350281796
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5454705755705393627}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3147523881517019609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5454705755705393627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ee365b64a867ca4cb1c01ab5c8c0e41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Test
+  playerAnim: {fileID: 0}
+  weaponIcon: {fileID: -4150271625632277798, guid: 7b10dc1a74c973e4cb43308bc731d812, type: 3}
+  weaponID: 2
+  weaponName: Great Sword
+  weaponType: Sword
+  damage: 25
+  attackSpeed: 0.6
+  canAttack: 1
+  weaponItemPrefab: {fileID: 8488653626473613077, guid: 35c560374f4558b4a96ead877277960d, type: 3}
+  attackType: 0
+  faction: 0
+  size: {x: 2.5, y: 1.75}
+  playerData: {fileID: 0}
+  playerDataSO: {fileID: 11400000, guid: ef6a2cc18674fd647817aa7c9f556b52, type: 2}

@@ -1,0 +1,2015 @@
+fileFormatVersion: 2
+guid: b59ab75c53addbb4d996d65d470e9987
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4021780988660979797
+    second: dada_0
+  - first:
+      213: -3191472086213209078
+    second: dada_1
+  - first:
+      213: 4386124065514604782
+    second: dada_2
+  - first:
+      213: 4040084868839109028
+    second: dada_3
+  - first:
+      213: 3941426264691775570
+    second: dada_4
+  - first:
+      213: -1519233002843370820
+    second: dada_5
+  - first:
+      213: -4000560350639764733
+    second: dada_6
+  - first:
+      213: -3421624682501936538
+    second: dada_7
+  - first:
+      213: -6417893119792544165
+    second: dada_8
+  - first:
+      213: 6052026281906815999
+    second: dada_9
+  - first:
+      213: 6399919521433762483
+    second: dada_10
+  - first:
+      213: -3512228198283099383
+    second: dada_11
+  - first:
+      213: 2551274991172420162
+    second: dada_12
+  - first:
+      213: 8064186682958600755
+    second: dada_13
+  - first:
+      213: 4262929684757609434
+    second: dada_14
+  - first:
+      213: 3358789993379974773
+    second: dada_15
+  - first:
+      213: 1513226684405070051
+    second: dada_16
+  - first:
+      213: -7439378502022304551
+    second: dada_17
+  - first:
+      213: -3696850254439555940
+    second: dada_18
+  - first:
+      213: -6902540993372665784
+    second: dada_19
+  - first:
+      213: 7410220703855886577
+    second: dada_20
+  - first:
+      213: 7474491114597348139
+    second: dada_21
+  - first:
+      213: -73970402870578226
+    second: dada_22
+  - first:
+      213: -8031326935761295226
+    second: dada_23
+  - first:
+      213: -4249139937204196305
+    second: dada_24
+  - first:
+      213: 4186494563518593497
+    second: dada_25
+  - first:
+      213: -8256292937241607151
+    second: dada_26
+  - first:
+      213: -4126166239940125169
+    second: dada_27
+  - first:
+      213: 7868840711024459701
+    second: dada_28
+  - first:
+      213: -2848049363985059597
+    second: dada_29
+  - first:
+      213: -6776579616247799555
+    second: dada_30
+  - first:
+      213: 7806237498403339352
+    second: dada_31
+  - first:
+      213: 5838965595109359077
+    second: dada_32
+  - first:
+      213: 4793471518963805357
+    second: dada_33
+  - first:
+      213: 2267017135607067030
+    second: dada_34
+  - first:
+      213: 7413344443246702519
+    second: dada_35
+  - first:
+      213: 1530244161659702307
+    second: dada_36
+  - first:
+      213: -2801609126613469139
+    second: dada_37
+  - first:
+      213: -1142954227303017585
+    second: dada_38
+  - first:
+      213: 1274686124315537323
+    second: dada_39
+  - first:
+      213: 2948869096079049527
+    second: dada_40
+  - first:
+      213: 5091919300043104270
+    second: dada_41
+  - first:
+      213: -5555342419551856521
+    second: dada_42
+  - first:
+      213: 1463568187837484544
+    second: dada_43
+  - first:
+      213: 9120693108453769763
+    second: dada_44
+  - first:
+      213: -6427234139698168698
+    second: dada_45
+  - first:
+      213: -5063331297340756936
+    second: dada_46
+  - first:
+      213: 7952805320959664731
+    second: dada_47
+  - first:
+      213: 2617884256226549811
+    second: dada_48
+  - first:
+      213: 7899728992063657837
+    second: dada_49
+  - first:
+      213: 8280764341870316645
+    second: dada_50
+  - first:
+      213: 5202737791832838973
+    second: dada_51
+  - first:
+      213: 5158987857949934360
+    second: dada_52
+  - first:
+      213: -8209285614893797167
+    second: dada_53
+  - first:
+      213: 1985016757556843522
+    second: dada_54
+  - first:
+      213: 9049179811355230760
+    second: dada_55
+  - first:
+      213: 7769797617063215421
+    second: dada_56
+  - first:
+      213: -2517153751188757416
+    second: dada_57
+  - first:
+      213: 2557088895996578602
+    second: dada_58
+  - first:
+      213: 8098769370045736964
+    second: dada_59
+  - first:
+      213: -555847432033996160
+    second: dada_60
+  - first:
+      213: -6689464809083896208
+    second: dada_61
+  - first:
+      213: 6811815171438786212
+    second: dada_62
+  - first:
+      213: 4943534165881341166
+    second: dada_63
+  - first:
+      213: 6577697211982771816
+    second: dada_64
+  - first:
+      213: 6735943324559700496
+    second: dada_65
+  - first:
+      213: -1049866657868959644
+    second: dada_66
+  - first:
+      213: -3718006658610989787
+    second: dada_67
+  - first:
+      213: -2746263534847087319
+    second: dada_68
+  - first:
+      213: 5489837127152907273
+    second: dada_69
+  - first:
+      213: -7271841829966056706
+    second: dada_70
+  - first:
+      213: -5191149792989425427
+    second: dada_71
+  - first:
+      213: -1700474829094606871
+    second: dada_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dada_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 929
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5589e89308c30d730800000000000000
+      internalID: 4021780988660979797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 930
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04dfa6fb0d95b3d0800000000000000
+      internalID: -3191472086213209078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 929
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee84ac15994aedc30800000000000000
+      internalID: 4386124065514604782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_3
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 929
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1f59d68c3411830800000000000000
+      internalID: 4040084868839109028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_4
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 829
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258195f1e42c2b630800000000000000
+      internalID: 3941426264691775570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_5
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 829
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba887612a99aeae0800000000000000
+      internalID: -1519233002843370820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_6
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 829
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bca959e872b78c0800000000000000
+      internalID: -4000560350639764733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_7
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 829
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a63c4da72f380d0800000000000000
+      internalID: -3421624682501936538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_8
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 829
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56875406301fe6a0800000000000000
+      internalID: -6417893119792544165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_9
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 829
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff34260a6dd1df350800000000000000
+      internalID: 6052026281906815999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 829
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bab52285e411d850800000000000000
+      internalID: 6399919521433762483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_11
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 829
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903c93fef0f024fc0800000000000000
+      internalID: -3512228198283099383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_12
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 729
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2428b255613f76320800000000000000
+      internalID: 2551274991172420162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_13
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 729
+        width: 53
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ade20ff0fb9ef60800000000000000
+      internalID: 8064186682958600755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_14
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 729
+        width: 59
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbf17a56f7f82b30800000000000000
+      internalID: 4262929684757609434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_15
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 729
+        width: 68
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ecc8e04b1dc9e20800000000000000
+      internalID: 3358789993379974773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_16
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 729
+        width: 68
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e83b9ce6af000510800000000000000
+      internalID: 1513226684405070051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_17
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 729
+        width: 70
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc684dfaa402c890800000000000000
+      internalID: -7439378502022304551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_18
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 729
+        width: 70
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c5154c74622bcc0800000000000000
+      internalID: -3696850254439555940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_19
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 729
+        width: 72
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848437aa98f3530a0800000000000000
+      internalID: -6902540993372665784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_20
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 729
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f04398187466d660800000000000000
+      internalID: 7410220703855886577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_21
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 629
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b237362311abab760800000000000000
+      internalID: 7474491114597348139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_22
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 629
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3b10d7f4439fef0800000000000000
+      internalID: -73970402870578226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_23
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 629
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688ebe624befa8090800000000000000
+      internalID: -8031326935761295226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_24
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 629
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ca4027db50805c0800000000000000
+      internalID: -4249139937204196305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_25
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 629
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d931a0ef9a691a30800000000000000
+      internalID: 4186494563518593497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_26
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 629
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114c52a3151cb6d80800000000000000
+      internalID: -8256292937241607151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_27
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 629
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ed8288aa9ecb6c0800000000000000
+      internalID: -4126166239940125169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_28
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 629
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfbebe8fecb33d60800000000000000
+      internalID: 7868840711024459701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_29
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 529
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0b4ec6132b978d0800000000000000
+      internalID: -2848049363985059597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_30
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 529
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0a56d2eb0c4f1a0800000000000000
+      internalID: -6776579616247799555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_31
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 529
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c3aa445a3555c60800000000000000
+      internalID: 7806237498403339352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_32
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 529
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed7838c54c280150800000000000000
+      internalID: 5838965595109359077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_33
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 529
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac2ac813f4d58240800000000000000
+      internalID: 4793471518963805357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_34
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 530
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691359bd210167f10800000000000000
+      internalID: 2267017135607067030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_35
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 528
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfe5595e7d71e660800000000000000
+      internalID: 7413344443246702519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_36
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 526
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c875b15f48c3510800000000000000
+      internalID: 1530244161659702307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_37
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 429
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2836b8c75fae19d0800000000000000
+      internalID: -2801609126613469139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_38
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 429
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8392179f296320f0800000000000000
+      internalID: -1142954227303017585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_39
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 429
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf62f7c64890b110800000000000000
+      internalID: 1274686124315537323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_40
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 429
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7334be0b1dc7ce820800000000000000
+      internalID: 2948869096079049527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_41
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 429
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00660010a12aa640800000000000000
+      internalID: 5091919300043104270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_42
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 429
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778d3fcb08577e2b0800000000000000
+      internalID: -5555342419551856521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_43
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 429
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e8d943383af4410800000000000000
+      internalID: 1463568187837484544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_44
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 329
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3228db20f06339e70800000000000000
+      internalID: 9120693108453769763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_45
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 329
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cf6075a90edc6a0800000000000000
+      internalID: -6427234139698168698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_46
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 329
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ce2e1030f6bb9b0800000000000000
+      internalID: -5063331297340756936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_47
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 329
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5223abbd4a0e5e60800000000000000
+      internalID: 7952805320959664731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_48
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 325
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330a8736cd7945420800000000000000
+      internalID: 2617884256226549811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_49
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 329
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d671fc9e9a971ad60800000000000000
+      internalID: 7899728992063657837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_50
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 329
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cc6e9ab4f2be270800000000000000
+      internalID: 8280764341870316645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_51
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 329
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3352b5d476d33840800000000000000
+      internalID: 5202737791832838973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_52
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 329
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813c8a19f18689740800000000000000
+      internalID: 5158987857949934360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_53
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 329
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0f7885a32c21e80800000000000000
+      internalID: -8209285614893797167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_54
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 229
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2049f5359323c8b10800000000000000
+      internalID: 1985016757556843522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_55
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 229
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82207740815259d70800000000000000
+      internalID: 9049179811355230760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_56
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 229
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31cabd34cdd3db60800000000000000
+      internalID: 7769797617063215421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_57
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 229
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8542a5feff5411dd0800000000000000
+      internalID: -2517153751188757416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_58
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 228
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bc8f88dca9c7320800000000000000
+      internalID: 2557088895996578602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_59
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 226
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408e36b35db946070800000000000000
+      internalID: 8098769370045736964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_60
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 223
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082fc40a4bb3948f0800000000000000
+      internalID: -555847432033996160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_61
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 216
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ef31dc23f3a23a0800000000000000
+      internalID: -6689464809083896208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_62
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 207
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6b931decd688e50800000000000000
+      internalID: 6811815171438786212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_63
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 223
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee44d54c126fa9440800000000000000
+      internalID: 4943534165881341166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_64
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 207
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8667f40a3cca84b50800000000000000
+      internalID: 6577697211982771816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_65
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 206
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0127b8fd3c0ea7d50800000000000000
+      internalID: 6735943324559700496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_66
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 223
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460b13c46df1e61f0800000000000000
+      internalID: -1049866657868959644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_67
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 206
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52574f094acf66cc0800000000000000
+      internalID: -3718006658610989787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_68
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 106
+        width: 43
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92da4d98ddf43e9d0800000000000000
+      internalID: -2746263534847087319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_69
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 106
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90433bed7c1df2c40800000000000000
+      internalID: 5489837127152907273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_70
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 105
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2fb0e226a351b90800000000000000
+      internalID: -7271841829966056706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_71
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 106
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0d50564c455f7b0800000000000000
+      internalID: -5191149792989425427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dada_72
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 106
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7a2560723b668e0800000000000000
+      internalID: -1700474829094606871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dada_0: 4021780988660979797
+      dada_1: -3191472086213209078
+      dada_10: 6399919521433762483
+      dada_11: -3512228198283099383
+      dada_12: 2551274991172420162
+      dada_13: 8064186682958600755
+      dada_14: 4262929684757609434
+      dada_15: 3358789993379974773
+      dada_16: 1513226684405070051
+      dada_17: -7439378502022304551
+      dada_18: -3696850254439555940
+      dada_19: -6902540993372665784
+      dada_2: 4386124065514604782
+      dada_20: 7410220703855886577
+      dada_21: 7474491114597348139
+      dada_22: -73970402870578226
+      dada_23: -8031326935761295226
+      dada_24: -4249139937204196305
+      dada_25: 4186494563518593497
+      dada_26: -8256292937241607151
+      dada_27: -4126166239940125169
+      dada_28: 7868840711024459701
+      dada_29: -2848049363985059597
+      dada_3: 4040084868839109028
+      dada_30: -6776579616247799555
+      dada_31: 7806237498403339352
+      dada_32: 5838965595109359077
+      dada_33: 4793471518963805357
+      dada_34: 2267017135607067030
+      dada_35: 7413344443246702519
+      dada_36: 1530244161659702307
+      dada_37: -2801609126613469139
+      dada_38: -1142954227303017585
+      dada_39: 1274686124315537323
+      dada_4: 3941426264691775570
+      dada_40: 2948869096079049527
+      dada_41: 5091919300043104270
+      dada_42: -5555342419551856521
+      dada_43: 1463568187837484544
+      dada_44: 9120693108453769763
+      dada_45: -6427234139698168698
+      dada_46: -5063331297340756936
+      dada_47: 7952805320959664731
+      dada_48: 2617884256226549811
+      dada_49: 7899728992063657837
+      dada_5: -1519233002843370820
+      dada_50: 8280764341870316645
+      dada_51: 5202737791832838973
+      dada_52: 5158987857949934360
+      dada_53: -8209285614893797167
+      dada_54: 1985016757556843522
+      dada_55: 9049179811355230760
+      dada_56: 7769797617063215421
+      dada_57: -2517153751188757416
+      dada_58: 2557088895996578602
+      dada_59: 8098769370045736964
+      dada_6: -4000560350639764733
+      dada_60: -555847432033996160
+      dada_61: -6689464809083896208
+      dada_62: 6811815171438786212
+      dada_63: 4943534165881341166
+      dada_64: 6577697211982771816
+      dada_65: 6735943324559700496
+      dada_66: -1049866657868959644
+      dada_67: -3718006658610989787
+      dada_68: -2746263534847087319
+      dada_69: 5489837127152907273
+      dada_7: -3421624682501936538
+      dada_70: -7271841829966056706
+      dada_71: -5191149792989425427
+      dada_72: -1700474829094606871
+      dada_8: -6417893119792544165
+      dada_9: 6052026281906815999
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
